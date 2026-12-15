@@ -1,0 +1,16 @@
+{
+  "name": "fuel-delivery-pricing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Robert Vaitechovskij",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "decimal.js": "^10.6.0"
+  }
+}
